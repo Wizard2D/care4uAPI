@@ -1,0 +1,8 @@
+{
+    "Koks tavo tikslas?": ["Pagerinti odos būklę", "Rasti tinkamus produktus", "Konsultuotis su dermatologu", "Visi aukščiau išvardinti"],
+    "Ar turi alergijų kosmetikos produktams?": ["Taip", "Ne", "Nežinau"],
+    "Ką šiuo metu naudoji odos priežiūrai?": ["Tik valiklį", "Valiklį ir drėkinamąjį", "Pilną priežiūros rutiną", "Nieko nenaudoju"],
+    "Kiek laiko turi šią problemą?": ["Mažiau nei mėnuo", "1-3 mėnesiai", "3-6 mėnesiai", "Daugiau nei 6 mėnesiai"],
+    "Koks tavo odos tipas?": ["Normali", "Sausa", "Riebi", "Mišri", "Jautri"],
+    "Kokia tavo pagrindinė odos problema?": ["Spuogai", "Sausumas", "Riebi oda", "Raukšlės", "Pigmentacija", "Jautrumas"]
+}
